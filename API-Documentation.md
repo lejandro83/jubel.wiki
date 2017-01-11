@@ -2,7 +2,7 @@
 
 + [Experiences](#experiences)
 + [Items](#items)
-+ [Itinerary ](#itinerary)
++ [Itineraries ](#itineraries)
 
 # Experiences
 
@@ -117,14 +117,14 @@ Will return:
 }
 
 ``` 
-# Itinerary 
+# itineraries 
 
 ### Get the information about an itinerary
 
 Example:
 
 ```bash
-curl -H "Accept: application/json" http://api.jubel.com/itinerary/:id
+curl -H "Accept: application/json" http://api.jubel.com/itineraries/:id
 ```
 
 Will return:
