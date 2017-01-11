@@ -117,7 +117,7 @@ Will return:
 }
 
 ``` 
-# itineraries 
+# Itineraries 
 
 ### Get the information about an itinerary
 
